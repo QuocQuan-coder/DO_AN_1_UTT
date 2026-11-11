@@ -1,4 +1,4 @@
-<img width="1536" height="1024" alt="1794323579724_40889104996839463_g5650803937766147293_df4d5abe02404463e362457dde538222" src="https://github.com/user-attachments/assets/844eaba3-489c-4cf6-85ef-ba412f3a8265" />
+<img width="1306" height="669" alt="chatbot" src="https://github.com/user-attachments/assets/f56453bf-c442-48a0-8380-eac2f0e557c7" />
 1	Công ty TNHH hai thành viên trở lên cần tối thiểu bao nhiêu thành viên?	<br>
 2	Thành lập công ty TNHH hai thành viên trở lên cần những giấy tờ gì?	<br>
 3	Thành viên là tổ chức nước ngoài cần chuẩn bị giấy tờ gì?	<br>

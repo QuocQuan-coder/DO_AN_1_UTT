@@ -1,0 +1,156 @@
+[2026-11-20 22:26:18] ERROR - ingestion - error reading file data\papers:Directory not found: 'data\papers'
+[2026-11-20 22:33:09] ERROR - ingestion - error reading file ..\data\papers:object of type 'DirectoryLoader' has no len()
+[2026-11-20 22:33:38] ERROR - ingestion - error reading file ..\data\papers:name 'file' is not defined
+[2026-11-20 22:35:20] INFO - ingestion - loaded 6 records from ..\data\papers
+[2026-11-23 10:23:04] ERROR - ingestion - error reading file ..\data\papers\json_data:File is not a zip file
+[2026-11-23 13:00:32] ERROR - ingestion - error reading file ..\data\papers\json_data:[Errno 13] Permission denied: '..\\data\\papers\\json_data'
+[2026-11-23 14:48:27] ERROR - ingestion - error reading file ..data\papers\json_data:[Errno 2] No such file or directory: '..data\\papers\\json_data'
+[2026-11-23 14:50:02] ERROR - ingestion - error reading file ..data\papers\json_data:[Errno 2] No such file or directory: '..data\\papers\\json_data'
+[2026-11-23 14:50:30] ERROR - ingestion - error reading file ..data\json_data:[Errno 2] No such file or directory: '..data\\json_data'
+[2026-11-23 14:50:51] ERROR - ingestion - error reading file ..data\json_data:[Errno 2] No such file or directory: '..data\\json_data'
+[2026-11-23 15:21:12] INFO - ingestion - Found 0 json file
+[2026-11-23 15:21:12] WARNING - ingestion - No json file found
+[2026-11-23 15:24:27] INFO - ingestion - Found 0 json file
+[2026-11-23 15:24:27] WARNING - ingestion - No json file found
+[2026-11-23 15:24:39] INFO - ingestion - Found 0 json file
+[2026-11-23 15:24:39] WARNING - ingestion - No json file found
+[2026-11-23 15:25:13] ERROR - ingestion - file not found:C:\DO_AN\Mini_project\RAG_chatbot\backend\..data\json_data
+[2026-11-23 15:26:06] ERROR - ingestion - file not found:C:\DO_AN\Mini_project\RAG_chatbot\backend\data\json_data
+[2026-11-23 15:27:57] ERROR - ingestion - file not found:C:\DO_AN\Mini_project\RAG_chatbot\backend\..data\json_data
+[2026-11-23 15:28:59] INFO - ingestion - Found 6 json file
+[2026-11-23 15:28:59] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:29:46] INFO - ingestion - Found 6 json file
+[2026-11-23 15:29:46] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:31:10] INFO - ingestion - Found 6 json file
+[2026-11-23 15:31:10] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:34:19] INFO - ingestion - Found 6 json file
+[2026-11-23 15:34:19] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:34:19] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\168_2025_ND-CP_623074.json
+[2026-11-23 15:34:19] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\296_2026_ND-CP_716470.json
+[2026-11-23 15:34:19] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-11-23 15:34:19] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\68_2025_TT-BTC_663263.json
+[2026-11-23 15:34:19] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\76_2025_QH15_659899.json
+[2026-11-23 15:37:53] INFO - ingestion - Found 6 json file
+[2026-11-23 15:37:53] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:37:53] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\168_2025_ND-CP_623074.json
+[2026-11-23 15:37:53] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\296_2026_ND-CP_716470.json
+[2026-11-23 15:37:53] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-11-23 15:37:53] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\68_2025_TT-BTC_663263.json
+[2026-11-23 15:37:53] INFO - ingestion - loaded 3 records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\76_2025_QH15_659899.json
+[2026-11-23 15:37:53] INFO - ingestion - Successfully loaded 6/6 JSON files
+[2026-11-23 15:51:31] INFO - ingestion - Found 6 json file
+[2026-11-23 15:51:31] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:51:31] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\168_2025_ND-CP_623074.json
+[2026-11-23 15:51:31] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\296_2026_ND-CP_716470.json
+[2026-11-23 15:51:31] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-11-23 15:51:31] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\68_2025_TT-BTC_663263.json
+[2026-11-23 15:51:31] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\76_2025_QH15_659899.json
+[2026-11-23 15:51:31] INFO - ingestion - Successfully loaded 6/6 JSON files
+[2026-11-23 15:51:49] INFO - ingestion - Found 6 json file
+[2026-11-23 15:51:49] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:52:18] INFO - ingestion - Found 6 json file
+[2026-11-23 15:52:18] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\121_2026_TT-BTC_721374.json
+[2026-11-23 15:52:18] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\168_2025_ND-CP_623074.json
+[2026-11-23 15:52:18] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\296_2026_ND-CP_716470.json
+[2026-11-23 15:52:18] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-11-23 15:52:18] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\68_2025_TT-BTC_663263.json
+[2026-11-23 15:52:18] INFO - ingestion - loaded records from C:\DO_AN\Mini_project\RAG_chatbot\data\json_data\76_2025_QH15_659899.json
+[2026-11-23 15:52:18] INFO - ingestion - Successfully loaded 6/6 JSON files
+[2026-12-02 21:20:34] INFO - ingestion - Successfully loader 3 records from121_2026_TT-BTC_721374.json
+[2026-12-02 21:20:34] INFO - ingestion - 121_2026_TT-BTC_721374.json: created 5 chunks
+[2026-12-02 21:20:34] INFO - ingestion - Successfully loader 3 records from168_2025_ND-CP_623074.json
+[2026-12-02 21:20:34] INFO - ingestion - 168_2025_ND-CP_623074.json: created 524 chunks
+[2026-12-02 21:20:34] INFO - ingestion - Successfully loader 3 records from296_2026_ND-CP_716470.json
+[2026-12-02 21:20:34] INFO - ingestion - 296_2026_ND-CP_716470.json: created 64 chunks
+[2026-12-02 21:20:34] INFO - ingestion - Successfully loader 3 records from59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-12-02 21:20:34] INFO - ingestion - 59_2020_QH14_da_xoa_dieu_het_hieu_luc.json: created 905 chunks
+[2026-12-02 21:20:34] INFO - ingestion - Successfully loader 3 records from68_2025_TT-BTC_663263.json
+[2026-12-02 21:20:34] INFO - ingestion - 68_2025_TT-BTC_663263.json: created 8 chunks
+[2026-12-02 21:20:34] INFO - ingestion - Successfully loader 3 records from76_2025_QH15_659899.json
+[2026-12-02 21:20:34] INFO - ingestion - 76_2025_QH15_659899.json: created 56 chunks
+[2026-12-02 21:20:34] INFO - ingestion - Total: 1562 chunks from 6 files
+[2026-12-02 21:20:34] ERROR - vector_database - Failed to connect to postgresql Missing enviroment variable:POSTGRES_PASSWORD
+[2026-12-02 21:24:08] INFO - ingestion - Successfully loader 3 records from121_2026_TT-BTC_721374.json
+[2026-12-02 21:24:08] INFO - ingestion - 121_2026_TT-BTC_721374.json: created 5 chunks
+[2026-12-02 21:24:08] INFO - ingestion - Successfully loader 3 records from168_2025_ND-CP_623074.json
+[2026-12-02 21:24:08] INFO - ingestion - 168_2025_ND-CP_623074.json: created 524 chunks
+[2026-12-02 21:24:08] INFO - ingestion - Successfully loader 3 records from296_2026_ND-CP_716470.json
+[2026-12-02 21:24:08] INFO - ingestion - 296_2026_ND-CP_716470.json: created 64 chunks
+[2026-12-02 21:24:08] INFO - ingestion - Successfully loader 3 records from59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-12-02 21:24:08] INFO - ingestion - 59_2020_QH14_da_xoa_dieu_het_hieu_luc.json: created 905 chunks
+[2026-12-02 21:24:08] INFO - ingestion - Successfully loader 3 records from68_2025_TT-BTC_663263.json
+[2026-12-02 21:24:08] INFO - ingestion - 68_2025_TT-BTC_663263.json: created 8 chunks
+[2026-12-02 21:24:08] INFO - ingestion - Successfully loader 3 records from76_2025_QH15_659899.json
+[2026-12-02 21:24:08] INFO - ingestion - 76_2025_QH15_659899.json: created 56 chunks
+[2026-12-02 21:24:08] INFO - ingestion - Total: 1562 chunks from 6 files
+[2026-12-02 21:24:08] INFO - vector_database - Connecting to PostgreSQL: localhost:5433/RAG_chatbot
+[2026-12-02 21:24:08] ERROR - vector_database - Failed to connect to postgresql No module named 'psycopg2'
+[2026-12-02 21:25:33] INFO - ingestion - Successfully loader 3 records from121_2026_TT-BTC_721374.json
+[2026-12-02 21:25:33] INFO - ingestion - 121_2026_TT-BTC_721374.json: created 5 chunks
+[2026-12-02 21:25:33] INFO - ingestion - Successfully loader 3 records from168_2025_ND-CP_623074.json
+[2026-12-02 21:25:33] INFO - ingestion - 168_2025_ND-CP_623074.json: created 524 chunks
+[2026-12-02 21:25:33] INFO - ingestion - Successfully loader 3 records from296_2026_ND-CP_716470.json
+[2026-12-02 21:25:33] INFO - ingestion - 296_2026_ND-CP_716470.json: created 64 chunks
+[2026-12-02 21:25:33] INFO - ingestion - Successfully loader 3 records from59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-12-02 21:25:33] INFO - ingestion - 59_2020_QH14_da_xoa_dieu_het_hieu_luc.json: created 905 chunks
+[2026-12-02 21:25:33] INFO - ingestion - Successfully loader 3 records from68_2025_TT-BTC_663263.json
+[2026-12-02 21:25:33] INFO - ingestion - 68_2025_TT-BTC_663263.json: created 8 chunks
+[2026-12-02 21:25:33] INFO - ingestion - Successfully loader 3 records from76_2025_QH15_659899.json
+[2026-12-02 21:25:33] INFO - ingestion - 76_2025_QH15_659899.json: created 56 chunks
+[2026-12-02 21:25:33] INFO - ingestion - Total: 1562 chunks from 6 files
+[2026-12-02 21:25:33] INFO - vector_database - Connecting to PostgreSQL: localhost:5433/RAG_chatbot
+[2026-12-02 21:25:33] INFO - vector_database - Connected to PostgreSQL successfully: database=RAG_chatbot, user=database_quan, port=5433
+[2026-12-02 21:25:33] INFO - vector_database - pgvector extension is enabled
+[2026-12-02 21:27:59] INFO - ingestion - Successfully loader 3 records from121_2026_TT-BTC_721374.json
+[2026-12-02 21:27:59] INFO - ingestion - 121_2026_TT-BTC_721374.json: created 5 chunks
+[2026-12-02 21:27:59] INFO - ingestion - Successfully loader 3 records from168_2025_ND-CP_623074.json
+[2026-12-02 21:27:59] INFO - ingestion - 168_2025_ND-CP_623074.json: created 524 chunks
+[2026-12-02 21:27:59] INFO - ingestion - Successfully loader 3 records from296_2026_ND-CP_716470.json
+[2026-12-02 21:27:59] INFO - ingestion - 296_2026_ND-CP_716470.json: created 64 chunks
+[2026-12-02 21:27:59] INFO - ingestion - Successfully loader 3 records from59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-12-02 21:27:59] INFO - ingestion - 59_2020_QH14_da_xoa_dieu_het_hieu_luc.json: created 905 chunks
+[2026-12-02 21:27:59] INFO - ingestion - Successfully loader 3 records from68_2025_TT-BTC_663263.json
+[2026-12-02 21:27:59] INFO - ingestion - 68_2025_TT-BTC_663263.json: created 8 chunks
+[2026-12-02 21:27:59] INFO - ingestion - Successfully loader 3 records from76_2025_QH15_659899.json
+[2026-12-02 21:27:59] INFO - ingestion - 76_2025_QH15_659899.json: created 56 chunks
+[2026-12-02 21:27:59] INFO - ingestion - Total: 1562 chunks from 6 files
+[2026-12-02 21:27:59] INFO - vector_database - Connecting to PostgreSQL: localhost:5433/RAG_chatbot
+[2026-12-02 21:27:59] INFO - vector_database - Connected to PostgreSQL successfully: database=RAG_chatbot, user=database_quan, port=5433
+[2026-12-02 21:27:59] INFO - vector_database - pgvector extension is enabled
+[2026-12-02 21:29:03] INFO - ingestion - Successfully loader 3 records from121_2026_TT-BTC_721374.json
+[2026-12-02 21:29:03] INFO - ingestion - 121_2026_TT-BTC_721374.json: created 5 chunks
+[2026-12-02 21:29:03] INFO - ingestion - Successfully loader 3 records from168_2025_ND-CP_623074.json
+[2026-12-02 21:29:03] INFO - ingestion - 168_2025_ND-CP_623074.json: created 524 chunks
+[2026-12-02 21:29:03] INFO - ingestion - Successfully loader 3 records from296_2026_ND-CP_716470.json
+[2026-12-02 21:29:03] INFO - ingestion - 296_2026_ND-CP_716470.json: created 64 chunks
+[2026-12-02 21:29:03] INFO - ingestion - Successfully loader 3 records from59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-12-02 21:29:03] INFO - ingestion - 59_2020_QH14_da_xoa_dieu_het_hieu_luc.json: created 905 chunks
+[2026-12-02 21:29:03] INFO - ingestion - Successfully loader 3 records from68_2025_TT-BTC_663263.json
+[2026-12-02 21:29:03] INFO - ingestion - 68_2025_TT-BTC_663263.json: created 8 chunks
+[2026-12-02 21:29:03] INFO - ingestion - Successfully loader 3 records from76_2025_QH15_659899.json
+[2026-12-02 21:29:03] INFO - ingestion - 76_2025_QH15_659899.json: created 56 chunks
+[2026-12-02 21:29:03] INFO - ingestion - Total: 1562 chunks from 6 files
+[2026-12-02 21:29:03] INFO - vector_database - Connecting to PostgreSQL: localhost:5433/RAG_chatbot
+[2026-12-02 21:29:03] INFO - vector_database - Connected to PostgreSQL successfully: database=RAG_chatbot, user=database_quan, port=5433
+[2026-12-02 21:29:03] INFO - vector_database - pgvector extension is enabled
+[2026-12-02 21:41:49] INFO - ingestion - Successfully loader 3 records from121_2026_TT-BTC_721374.json
+[2026-12-02 21:41:49] INFO - ingestion - 121_2026_TT-BTC_721374.json: created 5 chunks
+[2026-12-02 21:41:49] INFO - ingestion - Successfully loader 3 records from168_2025_ND-CP_623074.json
+[2026-12-02 21:41:49] INFO - ingestion - 168_2025_ND-CP_623074.json: created 524 chunks
+[2026-12-02 21:41:49] INFO - ingestion - Successfully loader 3 records from296_2026_ND-CP_716470.json
+[2026-12-02 21:41:49] INFO - ingestion - 296_2026_ND-CP_716470.json: created 64 chunks
+[2026-12-02 21:41:49] INFO - ingestion - Successfully loader 3 records from59_2020_QH14_da_xoa_dieu_het_hieu_luc.json
+[2026-12-02 21:41:49] INFO - ingestion - 59_2020_QH14_da_xoa_dieu_het_hieu_luc.json: created 905 chunks
+[2026-12-02 21:41:49] INFO - ingestion - Successfully loader 3 records from68_2025_TT-BTC_663263.json
+[2026-12-02 21:41:49] INFO - ingestion - 68_2025_TT-BTC_663263.json: created 8 chunks
+[2026-12-02 21:41:49] INFO - ingestion - Successfully loader 3 records from76_2025_QH15_659899.json
+[2026-12-02 21:41:49] INFO - ingestion - 76_2025_QH15_659899.json: created 56 chunks
+[2026-12-02 21:41:49] INFO - ingestion - Total: 1562 chunks from 6 files
+[2026-12-02 21:41:49] INFO - vector_database - Connecting to PostgreSQL: localhost:5433/RAG_chatbot
+[2026-12-02 21:41:49] INFO - vector_database - Connected to PostgreSQL successfully: database=RAG_chatbot, user=database_quan, port=5433
+[2026-12-02 21:41:49] INFO - vector_database - pgvector extension is enabled
+[2026-12-02 21:41:49] INFO - embedding - Loading model :BAAI/bge-m3
+[2026-12-02 22:02:13] INFO - embedding - Completed embedding texts1562
+[2026-12-02 22:02:14] INFO - vector_database - Built 1562 PostgreSQL records
+[2026-12-02 22:02:24] INFO - vector_database - Successfully saved 1562 records
+[2026-12-02 22:02:24] INFO - ingestion - All chunks have been uploaded to vector store

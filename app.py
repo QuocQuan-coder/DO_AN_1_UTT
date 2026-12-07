@@ -1,0 +1,44 @@
+import logging
+import os
+from backend.core.load_setting import load_settings
+from backend.llm.generator import generate_answer
+from backend.retrieval.retrieval import retrieve
+
+settings=load_settings()
+logger=logging.getLogger("chat")
+
+MAX_QUERY_LENGTH=int(os.getenv("MAX_QUERY_LENGTH","512"))
+def chat(question:str)->str:
+    if not question:
+        logger.warning(f"Received empty question")
+        return "Câu hỏi không được để trống.Vui lòng nhập câu hỏi"
+    if len(question)> MAX_QUERY_LENGTH:
+        logger.warning(f"Question length exceeds maximum limit")
+        return f"Câu hỏi vượt quá độ dài tối đa cho phép là {MAX_QUERY_LENGTH} ký tự"
+    try:
+        documents=retrieve(question)
+        if not documents:
+            logger.warning(f"No relevant document found")
+            return "Tôi không tìm thấy thông tin phù hợp trong dữ liệu hiện có"
+        context="\n\n".join(
+            f"[{i+1}] {doc.text}\n (Nguồn:{doc.metadata})"
+            for i,doc in enumerate(documents)
+        )
+        answer=generate_answer(question,context)
+        logger.info(f"Answer generated successfully")
+        return answer
+    except Exception as e:
+        logger.error(f"Exception during retrieval:{e}")
+        return "Đã có lỗi sảy ra trong quá trình truy xuất thông tin,Vui lòng thử lại sau"
+def main():
+    while True:
+        user_input=input("Câu hỏi của bạn:").strip()
+        if user_input.lower()=="exit":
+            print("EXITTING...")
+            break
+        if not user_input:
+            continue
+        answer=chat(question)
+        print(f"Bot:{answer}")
+if __name__=="__main__":
+    main()

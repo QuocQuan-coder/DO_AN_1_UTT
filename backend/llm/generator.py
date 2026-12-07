@@ -1,8 +1,8 @@
 import logging
 import time
 import ollama
-from core.load_setting import load_settings
-from llm.promt import build_prompt
+from backend.core.load_setting import load_settings
+from backend.llm.promt import build_prompt
 
 settings=load_settings()
 logger=logging.getLogger("llm")

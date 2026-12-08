@@ -1,7 +1,7 @@
 import logging
 import math
 
-from core.load_setting import load_settings
+from backend.core.load_setting import load_settings
 from embedding.ebd_texts import embed_texts
 
 setting=load_settings()

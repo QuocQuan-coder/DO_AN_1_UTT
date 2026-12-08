@@ -24,7 +24,7 @@ def chat(question:str)->str:
             f"[{i+1}] {doc.text}\n (Nguồn:{doc.metadata})"
             for i,doc in enumerate(documents)
         )
-        answer=generate_answer(question,context)
+        answer=generate_answer(context,question)
         logger.info(f"Answer generated successfully")
         return answer
     except Exception as e:
@@ -38,7 +38,7 @@ def main():
             break
         if not user_input:
             continue
-        answer=chat(question)
+        answer=chat(user_input)
         print(f"Bot:{answer}")
 if __name__=="__main__":
     main()

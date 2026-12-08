@@ -4,7 +4,9 @@ from pathlib import Path
 
 def load_settings():
     """Load settings from YAML and override with environment variables"""
-    with open("config/settings.yaml") as file:
+    CONFIG_PATH = Path(__file__).resolve().parents[1] / "config" / "settings.yaml"
+
+    with open(CONFIG_PATH, "r", encoding="utf-8") as file:
         settings = yaml.safe_load(file)
     
     # Override với environment variables

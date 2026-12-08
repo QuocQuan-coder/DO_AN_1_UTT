@@ -1,6 +1,6 @@
 import logging
 from sentence_transformers import SentenceTransformer
-from core.load_setting import load_settings
+from backend.core.load_setting import load_settings
 
 settings=load_settings()
 logger=logging.getLogger("embedding")

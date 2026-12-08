@@ -1,5 +1,5 @@
 import logging
-from core.load_setting import load_settings
+from backend.core.load_setting import load_settings
 from embedding.ebd_texts import embed_texts
 
 settings=load_settings()

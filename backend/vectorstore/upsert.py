@@ -1,7 +1,7 @@
 import logging
 import json
 import hashlib
-from core.load_setting import load_settings
+from backend.core.load_setting import load_settings
 from sqlalchemy import text
 from vectorstore.postgre_client import get_postgresql
 

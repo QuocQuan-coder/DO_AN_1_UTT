@@ -7,12 +7,12 @@ from backend.llm.promt import build_prompt
 settings=load_settings()
 logger=logging.getLogger("llm")
 LLM_CONFIG=settings["llm"]
-MODEL_PROVIDE=LLM_CONFIG.get("model_provide","ollama")
-MODEL_NAME=LLM_CONFIG.get("model_name","bge-m3")
-MODEL_BASE_URL=LLM_CONFIG.get("model_base_url","http://localhost:11434")
-MODEL_TEMPERATURE=LLM_CONFIG.get("model_temperature",0.2)
-MODEL_MAX_TOKENS=LLM_CONFIG.get("model_max_tokens",1024)
-MODEL_TIMEOUT=LLM_CONFIG.get("model_timeout",60)
+MODEL_PROVIDE=LLM_CONFIG.get("provider","ollama")
+MODEL_NAME=LLM_CONFIG.get("model_name","qwen3:1.7b")
+MODEL_BASE_URL=LLM_CONFIG.get("base_url","http://localhost:11434")
+MODEL_TEMPERATURE=LLM_CONFIG.get("temperature",0.2)
+MODEL_MAX_TOKENS=LLM_CONFIG.get("max_tokens",1024)
+MODEL_TIMEOUT=LLM_CONFIG.get("timeout",60)
 
 def generate_answer(context:str,question:str)->str:
     if not context or not context.strip():
@@ -29,10 +29,10 @@ def generate_answer(context:str,question:str)->str:
             engine=ollama.Client(host=MODEL_BASE_URL,timeout=MODEL_TIMEOUT)
             response=engine.chat(
                 model=MODEL_NAME,
-                messages={"role":"system","context":promt},
+                messages=[{"role":"user","content":promt}],
                 options={
                     "temperature":MODEL_TEMPERATURE,
-                    "max_tokens":MODEL_MAX_TOKENS
+                    "num_predict":MODEL_MAX_TOKENS
                 }
             )
             answer=response["message"]["content"].strip()

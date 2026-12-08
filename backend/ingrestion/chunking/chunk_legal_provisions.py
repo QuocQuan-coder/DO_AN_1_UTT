@@ -1,7 +1,7 @@
 import json
 import logging
 from pathlib import Path
-from core.load_setting import load_settings
+from backend.core.load_setting import load_settings
 from core.setup_logging import setup_logging
 from vectorstore.index import build_postgresql_point
 from vectorstore.upsert import upsert_chunk

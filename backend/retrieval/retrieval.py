@@ -1,11 +1,12 @@
 import logging
-from core.load_setting import load_setting
-from embedding.ebd_texts import ebd_texts
-from core.schema import RetrievalDocument
-from vectorstore.postgre_client import get_postgres_vectorstore
+from backend.core.load_setting import load_settings
+from backend.embedding.ebd_texts import embed_texts
+from backend.core.schema import RetrievalDocument
+from backend.vectorstore.postgre_client import get_postgresql
 from sqlalchemy import text
+from sqlalchemy.exc import SQLAlchemyError
 
-settings=load_setting()
+settings=load_settings()
 logger=logging.getLogger("retrieval")
 
 RETRIEVAL_CONFIG=settings["retrieval"]
@@ -14,17 +15,17 @@ RETREVAL_TOPK=RETRIEVAL_CONFIG.get("top_k",5)
 RETREVAL_SCORE_THRESHOLD=RETRIEVAL_CONFIG.get("score_threshold",0.4)
 
 def retrieve(query:str)->list[RetrievalDocument]:
-    if not query or query.strip():
+    if not query or not query.strip():
         logger.warning(f"Empty query received for retrieval")
         return []
     try:
-        vectors=ebd_texts([query])
+        vectors=embed_texts([query])
         if not vectors:
             logger.error(f"Failed to generate embedding for the query")
             return []
         query_vector=vectors[0]
         query_vector_str=("["+",".join(str(float(x)) for x in query_vector)+"]")
-        engine=get_postgres_vectorstore()
+        engine=get_postgresql()
         query_sql=text("""
            WITH scored_chunks AS (
 
@@ -88,7 +89,7 @@ def retrieve(query:str)->list[RetrievalDocument]:
             f"Retrieved {len(documents)} documents"
         )
         return documents
-    except ResponseHandlingException as e:
+    except SQLAlchemyError as e:
         logger.error(f"Error during retrieval from postgres: {e}")
         raise ConnectionError("Cannot connect to vector database")
     except Exception as e:

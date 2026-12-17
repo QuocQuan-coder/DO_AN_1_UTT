@@ -30,6 +30,7 @@ def retrieve(query:str)->list[RetrievalDocument]:
            WITH scored_chunks AS (
 
                 SELECT
+                    id AS chunk_id,
                     CONCAT(
                         document_id::text,
                         ':',
@@ -52,6 +53,7 @@ def retrieve(query:str)->list[RetrievalDocument]:
             )
 
             SELECT
+                chunk_id,
                 id,
                 text,
                 metadata,
@@ -82,7 +84,8 @@ def retrieve(query:str)->list[RetrievalDocument]:
                     id=str(row["id"]),
                     score=float(row["score"]),
                     text=row["text"] or "",
-                    metadata=metadata
+                    metadata=metadata,
+                    chunk_id=int(row["chunk_id"]) if row.get("chunk_id") is not None else None,
                 )
             )
         logger.info(

@@ -449,3 +449,54 @@ def get_messages_with_sources(
         }
         for m in msg_rows
     ]
+
+
+def get_recent_messages(
+    conversation_id: int, limit: int = 6, exclude_message_id: int | None = None
+) -> list[dict[str, str]]:
+    """Fetch the most recent messages for a conversation in chronological order."""
+    if limit <= 0:
+        return []
+    engine = get_postgresql()
+    with engine.connect() as conn:
+        if exclude_message_id is not None:
+            rows = conn.execute(
+                text(
+                    """
+                    SELECT role, content
+                    FROM (
+                        SELECT id, role, content, created_at
+                        FROM messages
+                        WHERE conversation_id = :conversation_id
+                          AND id <> :exclude_message_id
+                        ORDER BY created_at DESC, id DESC
+                        LIMIT :limit
+                    ) sub
+                    ORDER BY created_at ASC, id ASC
+                    """
+                ),
+                {
+                    "conversation_id": conversation_id,
+                    "exclude_message_id": exclude_message_id,
+                    "limit": limit,
+                },
+            ).mappings().all()
+        else:
+            rows = conn.execute(
+                text(
+                    """
+                    SELECT role, content
+                    FROM (
+                        SELECT id, role, content, created_at
+                        FROM messages
+                        WHERE conversation_id = :conversation_id
+                        ORDER BY created_at DESC, id DESC
+                        LIMIT :limit
+                    ) sub
+                    ORDER BY created_at ASC, id ASC
+                    """
+                ),
+                {"conversation_id": conversation_id, "limit": limit},
+            ).mappings().all()
+
+    return [{"role": str(r["role"]), "content": str(r["content"])} for r in rows]

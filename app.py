@@ -16,8 +16,7 @@ from dotenv import load_dotenv
 
 from backend.core.load_setting import load_settings
 from backend.database import chat_repository as repo
-from backend.llm.generator import generate_answer
-from backend.retrieval.retrieval import retrieve
+from backend.retrieval.pipeline import run_rag_pipeline
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 FRONTEND_DIR = PROJECT_ROOT / "frontend"
@@ -239,38 +238,6 @@ def _make_auto_title(question: str) -> str:
     return clean[:53].rstrip() + "..."
 
 
-def _run_rag_pipeline(question: str) -> tuple[str, list[dict[str, Any]]]:
-    documents = retrieve(question)
-    if not documents:
-        return (
-            "Tôi không tìm thấy thông tin phù hợp trong dữ liệu hiện có. Bạn có thể diễn đạt cụ thể hơn về vấn đề pháp luật doanh nghiệp cần tra cứu.",
-            [],
-        )
-
-    context = "\n\n".join(
-        f"[{i + 1}] {doc.text}\n (Nguồn:{doc.metadata})"
-        for i, doc in enumerate(documents)
-    )
-    answer = generate_answer(context, question)
-
-    sources: list[dict[str, Any]] = []
-    for idx, doc in enumerate(documents, start=1):
-        meta = doc.metadata if isinstance(doc.metadata, dict) else {}
-        sources.append(
-            {
-                "chunk_id": doc.chunk_id,
-                "rank": idx,
-                "score": round(float(doc.score), 4),
-                "document_title": meta.get("title") or meta.get("source") or f"Tài liệu #{idx}",
-                "document_number": meta.get("document_number") or meta.get("source"),
-                "document_type": meta.get("type"),
-                "content": doc.text,
-                "metadata": meta,
-            }
-        )
-    return answer, sources
-
-
 async def handle_chat(request: web.Request) -> web.Response:
     user = await _require_user(request)
     conv_id = int(request.match_info["id"])
@@ -301,8 +268,12 @@ async def handle_chat(request: web.Request) -> web.Response:
         repo.save_user_message, conv_id, question, auto_title
     )
 
+    history = await asyncio.to_thread(
+        repo.get_recent_messages, conv_id, 6, user_msg["id"]
+    )
+
     try:
-        answer, sources = await asyncio.to_thread(_run_rag_pipeline, question)
+        answer, sources = await asyncio.to_thread(run_rag_pipeline, question, history)
     except Exception as exc:
         logger.error("RAG pipeline failed: %s", exc, exc_info=True)
         answer = "Đã có lỗi xảy ra trong quá trình truy xuất thông tin. Vui lòng thử lại sau."
